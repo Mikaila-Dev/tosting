@@ -9,7 +9,7 @@ export function SendMessage() {
     await fetch("https://testing-exze.onrender.com/users", {
       method: "POST",
       headers: {
-        "Content-type": "application/json"
+        "Content-Type": "application/json"
       },
       body: JSON.stringify({
         name: email,
